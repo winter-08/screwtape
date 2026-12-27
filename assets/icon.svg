@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2a2420"/>
+      <stop offset="100%" stop-color="#120f0e"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff4e0" stop-opacity="0.22"/>
+      <stop offset="40%" stop-color="#fff4e0" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.4"/>
+    </linearGradient>
+    <linearGradient id="shell" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3a332e"/>
+      <stop offset="100%" stop-color="#1e1a18"/>
+    </linearGradient>
+    <linearGradient id="label" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f6eedc"/>
+      <stop offset="100%" stop-color="#e2d2b4"/>
+    </linearGradient>
+    <linearGradient id="brass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f5d487"/>
+      <stop offset="55%" stop-color="#c9933b"/>
+      <stop offset="100%" stop-color="#875a1a"/>
+    </linearGradient>
+    <linearGradient id="crimson" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#c9352d"/>
+      <stop offset="100%" stop-color="#8d1c17"/>
+    </linearGradient>
+    <clipPath id="squircle">
+      <rect x="96" y="96" width="832" height="832" rx="188" ry="188"/>
+    </clipPath>
+  </defs>
+
+  <!-- macOS HIG squircle tile -->
+  <g clip-path="url(#squircle)">
+    <rect x="96" y="96" width="832" height="832" fill="url(#bg)"/>
+    <ellipse cx="512" cy="220" rx="370" ry="170" fill="#ffffff" opacity="0.045"/>
+
+    <!-- Cassette outer shell -->
+    <rect x="184" y="278" width="656" height="468" rx="58" fill="url(#shell)" stroke="#524841" stroke-width="8"/>
+
+    <!-- Corner brass micro-screws -->
+    <circle cx="230" cy="324" r="14" fill="url(#brass)" opacity="0.88"/>
+    <circle cx="794" cy="324" r="14" fill="url(#brass)" opacity="0.88"/>
+    <circle cx="230" cy="700" r="14" fill="url(#brass)" opacity="0.88"/>
+    <circle cx="794" cy="700" r="14" fill="url(#brass)" opacity="0.88"/>
+
+    <!-- Warm parchment upper label -->
+    <rect x="236" y="318" width="552" height="280" rx="28" fill="url(#label)"/>
+
+    <!-- Crimson epistolary band -->
+    <rect x="236" y="350" width="552" height="44" fill="url(#crimson)"/>
+
+    <!-- Subtle parchment rule -->
+    <line x1="276" y1="422" x2="748" y2="422" stroke="#c7b597" stroke-width="6"/>
+
+    <!-- Recessed smoked tape window -->
+    <rect x="290" y="448" width="444" height="130" rx="65" fill="#141110" stroke="#7d6e5a" stroke-width="7"/>
+
+    <!-- Magnetic tape pack & bridge -->
+    <circle cx="382" cy="513" r="72" fill="#2a221d"/>
+    <circle cx="642" cy="513" r="56" fill="#2a221d"/>
+    <rect x="434" y="476" width="156" height="74" rx="12" fill="#1e1815" stroke="#3c332c" stroke-width="5"/>
+    <line x1="454" y1="513" x2="570" y2="513" stroke="#6c5947" stroke-width="7" stroke-dasharray="14 14"/>
+
+    <!-- Left antique brass 6-tooth reel hub -->
+    <circle cx="382" cy="513" r="45" fill="url(#brass)"/>
+    <circle cx="382" cy="513" r="22" fill="#141110"/>
+    <g stroke="#141110" stroke-width="9" stroke-linecap="round">
+      <line x1="382" y1="476" x2="382" y2="492"/>
+      <line x1="382" y1="534" x2="382" y2="550"/>
+      <line x1="345" y1="513" x2="361" y2="513"/>
+      <line x1="403" y1="513" x2="419" y2="513"/>
+    </g>
+
+    <!-- Right antique brass reel hub -->
+    <circle cx="642" cy="513" r="45" fill="url(#brass)"/>
+    <circle cx="642" cy="513" r="22" fill="#141110"/>
+    <g stroke="#141110" stroke-width="9" stroke-linecap="round">
+      <line x1="642" y1="476" x2="642" y2="492"/>
+      <line x1="642" y1="534" x2="642" y2="550"/>
+      <line x1="605" y1="513" x2="621" y2="513"/>
+      <line x1="663" y1="513" x2="679" y2="513"/>
+    </g>
+
+    <!-- Bottom pinch-roller trapezoid & crimson wax dot -->
+    <path d="M322 746 L362 642 C368 628 381 619 397 619 L627 619 C643 619 656 628 662 642 L702 746 Z"
+          fill="#2a2421" stroke="#4c423b" stroke-width="7"/>
+    <circle cx="414" cy="688" r="18" fill="#110e0d"/>
+    <circle cx="610" cy="688" r="18" fill="#110e0d"/>
+    <circle cx="512" cy="698" r="16" fill="url(#crimson)"/>
+  </g>
+
+  <!-- Subtle specular inner border -->
+  <rect x="99" y="99" width="826" height="826" rx="185" ry="185" fill="none" stroke="url(#rim)" stroke-width="6"/>
+</svg>
